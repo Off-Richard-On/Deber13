@@ -1,0 +1,7 @@
+.idea/
+*.iml
+cmake-build-*/
+*.exe
+*.o
+*.obj
+.env
